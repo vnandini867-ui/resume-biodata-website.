@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal resume website">
+  <title>Resume | Your Name</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html">MyPortfolio<span>.</span></a>
+      <div class="nav-links">
+        <a class="active" href="index.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-layout">
+    <section class="hero">
+      <div class="avatar" aria-hidden="true">YN</div>
+      <div class="hero-copy">
+        <p class="eyebrow">CURRICULUM VITAE</p>
+        <h1>Your Name</h1>
+        <p class="role">Computer Science Student</p>
+        <p class="intro">A motivated student interested in software development, problem-solving and learning new technologies. I enjoy working with a team and turning ideas into useful projects.</p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Contact Me</a>
+          <button class="button button-outline" type="button" onclick="window.print()">Print Resume</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="content-grid">
+      <div class="main-column">
+        <section class="panel" id="objective">
+          <h2>Career Objective</h2>
+          <p>To begin my career in a growth-oriented organisation where I can apply my technical knowledge, improve my skills and contribute to meaningful software projects.</p>
+        </section>
+
+        <section class="panel">
+          <h2>Education</h2>
+          <div class="timeline-item">
+            <div class="timeline-heading"><h3>Bachelor of Engineering – Computer Science</h3><span>2023 – Present</span></div>
+            <p class="muted">Your College Name · Your University</p>
+            <p>Currently pursuing undergraduate studies. Add your CGPA or percentage here.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-heading"><h3>Pre-University Course</h3><span>2021 – 2023</span></div>
+            <p class="muted">Your College Name</p>
+            <p>Stream: Science · Percentage: Your Percentage</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-heading"><h3>SSLC</h3><span>2020 – 2021</span></div>
+            <p class="muted">Your School Name</p>
+            <p>Percentage: Your Percentage</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Projects</h2>
+          <div class="project-item">
+            <h3>Project Title One</h3>
+            <p>A short description of your project, the problem it solves and your contribution.</p>
+            <p class="tags">HTML · CSS · JavaScript</p>
+          </div>
+          <div class="project-item">
+            <h3>Project Title Two</h3>
+            <p>Describe another academic or personal project and the technologies used.</p>
+            <p class="tags">Python · Flask · SQLite</p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="side-column">
+        <section class="panel">
+          <h2>Technical Skills</h2>
+          <ul class="skill-list">
+            <li>HTML and CSS</li><li>JavaScript</li><li>Python</li><li>Java / C (edit as needed)</li><li>DBMS and SQL</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2>Strengths</h2>
+          <ul class="bullet-list"><li>Communication</li><li>Teamwork</li><li>Leadership</li><li>Critical thinking</li><li>Willingness to learn</li></ul>
+        </section>
+        <section class="panel">
+          <h2>Certifications</h2>
+          <ul class="bullet-list"><li>Course / Certificate Name – Platform</li><li>Workshop / Participation – Organisation</li></ul>
+        </section>
+        <section class="panel" id="contact">
+          <h2>Contact</h2>
+          <p><strong>Email</strong><br><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <p><strong>Phone</strong><br>+91 00000 00000</p>
+          <p><strong>Location</strong><br>Your City, Karnataka</p>
+          <p><strong>LinkedIn</strong><br><a href="https://www.linkedin.com/" target="_blank" rel="noopener">Your LinkedIn Profile</a></p>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><p>© <span id="year"></span> Your Name · Resume Website</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
